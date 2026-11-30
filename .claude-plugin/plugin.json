@@ -1,8 +1,20 @@
 {
   "name": "penny",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Penny, your token-budget assistant for Claude Code: watches context and 5h/weekly usage, suggests the right model and effort for each request, compacts at the right moment without losing state, blocks context-flooding commands, and gives project-specific tips.",
-  "author": { "name": "Mani Najafi" },
+  "author": {
+    "name": "Mani Najafi"
+  },
   "license": "MIT",
-  "keywords": ["assistant", "model-routing", "tokens", "context", "compact", "cost", "efficiency"]
+  "keywords": [
+    "assistant",
+    "model-routing",
+    "tokens",
+    "context",
+    "compact",
+    "cost",
+    "efficiency"
+  ],
+  "homepage": "https://github.com/maninajafi-sys/Penny",
+  "repository": "https://github.com/maninajafi-sys/Penny"
 }
