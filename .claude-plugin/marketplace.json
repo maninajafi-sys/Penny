@@ -1,0 +1,14 @@
+{
+  "name": "penny",
+  "owner": { "name": "Mani Najafi" },
+  "metadata": { "description": "Penny: your token-budget assistant for Claude Code." },
+  "plugins": [
+    {
+      "name": "penny",
+      "source": "./",
+      "description": "Watches context and 5h/weekly usage, suggests the right model and effort, compacts without losing state, blocks context-flooding commands, gives project-specific tips.",
+      "version": "1.0.0",
+      "author": { "name": "Mani Najafi" }
+    }
+  ]
+}
