@@ -24,9 +24,7 @@ In Claude Code:
 ```
 /plugin marketplace add maninajafi-sys/Penny
 /plugin install penny@penny
-```
-Mirror (Iran): `/plugin marketplace add https://hamgit.ir/mani.najafi/penny.git`
-Local development: `claude --plugin-dir ./penny`
+```Local development: `claude --plugin-dir ./penny`
 Requires Node.js 18+.
 
 ## Config (env vars, e.g. in settings.json "env")
