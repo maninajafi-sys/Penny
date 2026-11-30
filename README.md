@@ -22,7 +22,7 @@ Spend fewer tokens without doing less work.
 ## Install
 In Claude Code:
 ```
-/plugin marketplace add <GITLAB_REPO_URL>
+/plugin marketplace add https://hamgit.ir/mani.najafi/penny.git
 /plugin install penny@penny
 ```
 Local development: `claude --plugin-dir ./penny`
